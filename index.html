@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>منصتي التعليمية | نسخة تجريبية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">✦</div><div><strong>منصتي</strong><small>تعلّم • العب • تقدّم</small></div></div>
+    <nav>
+      <a class="nav-link active" href="#home">⌂ <span>الرئيسية</span></a>
+      <a class="nav-link" href="#subjects">▤ <span>موادي</span></a>
+      <a class="nav-link" href="#tutor">✧ <span>المدرس الذكي</span></a>
+      <a class="nav-link" href="#games">♜ <span>التحديات</span></a>
+      <a class="nav-link" href="#progress">◷ <span>تقدمي</span></a>
+    </nav>
+    <div class="sidebar-note"><span>🎯</span><b>هدفنا</b><p>نفهم المنهج خطوة بخطوة، ونتعلم من غير ملل.</p></div>
+    <div class="profile"><div class="avatar">ط</div><div><b>طالب جديد</b><small>ابدأ رحلتك التعليمية</small></div></div>
+  </aside>
+
+  <main class="main" id="home">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+      <div><span class="eyebrow">مساحتك التعليمية</span><h1>أهلاً بيك 👋</h1></div>
+      <div class="top-actions"><span class="streak">🔥 0 يوم</span><button class="primary small" id="startBtn">ابدأ التعلم</button></div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy"><span class="pill">رحلتك تبدأ من هنا</span><h2>اتعلم بطريقتك،<br><em>وتقدّم كل يوم.</em></h2>
+        <p>شرح مبسّط، تدريبات وتحديات ممتعة — وكل إجابة تعليمية هتكون مبنية على المنهج اللي بنضيفه للمنصة.</p>
+        <a class="hero-btn" href="#subjects">اختار مرحلتك <span>←</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="book">📚</div><div class="spark s1">✦</div><div class="spark s2">✧</div><div class="mini-card">⭐ <b>خطوة جديدة</b><small>كل درس يقرّبك لهدفك</small></div></div>
+    </section>
+
+    <section class="section" id="subjects">
+      <div class="section-head"><div><span class="eyebrow">خصص تجربتك</span><h2>اختار مرحلتك الدراسية</h2></div><span class="muted">مصر 🇪🇬</span></div>
+      <div class="stage-grid">
+        <button class="stage-card" data-stage="أولى إعدادي"><span class="stage-icon mint">📘</span><b>أولى إعدادي</b><small>المرحلة الإعدادية</small><span class="arrow">←</span></button>
+        <button class="stage-card" data-stage="تانية إعدادي"><span class="stage-icon blue">🧭</span><b>تانية إعدادي</b><small>المرحلة الإعدادية</small><span class="arrow">←</span></button>
+        <button class="stage-card" data-stage="تالتة إعدادي"><span class="stage-icon purple">🎓</span><b>تالتة إعدادي</b><small>المرحلة الإعدادية</small><span class="arrow">←</span></button>
+        <button class="stage-card" data-stage="أولى ثانوي"><span class="stage-icon orange">🚀</span><b>أولى ثانوي</b><small>المرحلة الثانوية</small><span class="arrow">←</span></button>
+        <button class="stage-card" data-stage="تانية ثانوي"><span class="stage-icon pink">🧠</span><b>تانية ثانوي</b><small>المرحلة الثانوية</small><span class="arrow">←</span></button>
+        <button class="stage-card" data-stage="تالتة ثانوي"><span class="stage-icon yellow">🏆</span><b>تالتة ثانوي</b><small>المرحلة الثانوية</small><span class="arrow">←</span></button>
+      </div>
+      <p class="selection" id="selection">اختار مرحلة عشان نجهزلك المواد والدروس.</p>
+    </section>
+
+    <section class="section two-col">
+      <div class="panel" id="tutor"><div class="panel-head"><div><span class="eyebrow">مساعدك الدراسي</span><h2>المدرس الذكي ✨</h2></div><span class="status"><i></i> نموذج تجريبي</span></div>
+        <p class="panel-desc">اسأل عن درس من المنهج. في النسخة الحالية دي واجهة تجريبية فقط؛ ربط الذكاء الاصطناعي هيتم بعد تجهيز ملفات المنهج.</p>
+        <div class="chat-preview"><div class="bot-avatar">✦</div><div class="bubble"><b>أهلاً بيك!</b><p>لما نضيف المنهج، هقدر أشرحلك منه وأوضح مصدر الإجابة.</p></div></div>
+        <div class="fake-input"><span>اكتب سؤالك عن الدرس...</span><button disabled title="سيتم تفعيلها بعد ربط الذكاء الاصطناعي">➤</button></div>
+      </div>
+      <div class="panel" id="games"><div class="panel-head"><div><span class="eyebrow">اتعلم بالتحدي</span><h2>ركن التحديات 🎮</h2></div></div>
+        <div class="challenge"><div class="challenge-icon">⚡</div><div><b>تحدي الدرس</b><small>اختبر فهمك بعد كل درس</small></div><span class="locked">قريباً</span></div>
+        <div class="challenge"><div class="challenge-icon">🧩</div><div><b>اختار الإجابة</b><small>أسئلة سريعة ونقاط خبرة</small></div><span class="locked">قريباً</span></div>
+        <div class="challenge"><div class="challenge-icon">🏅</div><div><b>إنجازاتك</b><small>شارات ومستويات جديدة</small></div><span class="locked">قريباً</span></div>
+      </div>
+    </section>
+
+    <section class="section panel upload-panel" id="progress"><div><span class="eyebrow">إدارة المحتوى</span><h2>مكتبة المناهج</h2><p class="panel-desc">دي هتبقى مساحة رفع ملفات PDF وتنظيمها حسب الصف والمادة والوحدة. الرفع الفعلي هيتضاف في مرحلة لوحة التحكم.</p></div><div class="upload-box"><div class="upload-icon">⇧</div><b>إضافة منهج PDF</b><small>ميزة قيد التجهيز — لا يتم رفع ملفات في هذه النسخة</small><button class="secondary" disabled>إضافة ملف قريباً</button></div></section>
+
+    <footer>نسخة أولية تجريبية · المنصة قيد التطوير <span>✦</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
